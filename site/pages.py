@@ -16,7 +16,7 @@ import struct
 import sys
 
 # Ordre d'affichage du sélecteur de langue.
-LANGUES = ["fr", "en", "de", "es", "fa"]
+LANGUES = ["fr", "en", "de", "es", "it", "fa"]
 
 # Langues écrites de droite à gauche : la page reçoit dir="rtl".
 RTL = {"fa"}
@@ -126,6 +126,31 @@ PAGES = {
         "navigation": "Idiomas",
         "suggestion": "Este libro también está disponible en español.",
         "suggestion_lien": "Leerlo en español",
+    },
+    "it": {
+        "nom": "Italiano",
+        "titre": "Sicurezza in parapendio",
+        "sous_titre": "A nostro rischio e pericolo?",
+        "description": "Incidenti, statistiche, miti e cultura della sicurezza in parapendio: un libro gratuito di Julien Garcia, pilota, allenatore e investigatore sugli incidenti.",
+        "titre_lecture": "Sicurezza in parapendio: leggere il libro online",
+        "description_lecture": "Leggi gratuitamente online Sicurezza in parapendio, il libro di Julien Garcia sui nostri incidenti, i loro numeri e le convinzioni della nostra comunità.",
+        "locale": "it_IT",
+        "gratuit": "Libro gratuito",
+        "accueil": "Home",
+        "introuvable": "Questa pagina non esiste.",
+        "image_alt": "Copertina del libro Sicurezza in parapendio: un parapendio sopra le montagne al crepuscolo",
+        "presentation": "Questo libro non è un manuale di volo. È uno sguardo sulla nostra comunità e sul modo in cui concepisce la sicurezza, scritto da un pilota, allenatore e investigatore sugli incidenti. È gratuito, da leggere online o da scaricare.",
+        "lire": "Leggi online",
+        "pdf": "Scarica il PDF",
+        "epub": "Scarica l’EPUB",
+        "fichier": "Sicurezza in parapendio - A nostro rischio e pericolo",
+        # Traduction complète, faite par un pilote bénévole : pas de message sur les traductions en cours.
+        "traductions": "",
+        "licence": 'Distribuito con licenza <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it">CC BY-NC-ND 4.0</a>: puoi condividerlo liberamente citando l’autore, senza uso commerciale né modifiche.',
+        "autres": "Questo libro è disponibile anche in",
+        "navigation": "Lingue",
+        "suggestion": "Questo libro è disponibile anche in italiano.",
+        "suggestion_lien": "Leggilo in italiano",
     },
     "fa": {
         "nom": "فارسی",

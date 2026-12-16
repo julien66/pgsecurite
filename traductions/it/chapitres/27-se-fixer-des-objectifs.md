@@ -1,0 +1,32 @@
+## Fissare degli obiettivi
+
+Tutti parlano di sicurezza: le federazioni, le scuole, i costruttori, gli organizzatori, i club. Ma che cosa ci aspettiamo concretamente? Chi si dota di un vero progetto o anche solo di un piano programmatico numerico? Ho visto annunci ad effetto, campagne, cantieri di lavoro, misure concrete, ma scriviamo molto raramente nero su bianco il risultato atteso, o anche solo la data in cui verificheremo tale risultato.
+
+Converrebbe puntare a zero decessi? Questo libro ha ampiamente mostrato perché e in che modo la natura stessa della nostra attività sembri contraria a una simile ambizione. Dovremmo allora definire una soglia di accettabilità? Per praticante o per ora di volo? Sembra davvero difficile sul piano morale.
+
+In ogni caso, senza un obiettivo, una politica di sicurezza non può né avere successo né fallire. Una buona annata diventa la prova che le misure funzionano, una cattiva annata diventa un colpo di sfortuna. Tutte le proposte che questo libro ha potuto avanzare hanno valore solo se sappiamo dire, dopo qualche anno, se sono servite oppure no. Vorrei proporre almeno due criteri fondamentali a questo scopo.
+
+### Primo criterio: spezzare l’aumento meccanico
+
+Il primo è quasi aritmetico. Più praticanti significa più incidenti. Se il rischio resta lo stesso per ciascuno, il numero di incidenti e di morti segue semplicemente il numero di piloti.
+
+Ebbene, questo numero aumenta. La FFVL è passata da 34.387 tessere nel 2023 a 37.680 nel 2026, ossia oltre il 4% all’anno negli ultimi due anni (vedi «La forza delle nostre credenze»)[^c-obj-licences]. Dal 2007 la federazione perde in media circa 5 piloti di parapendio ogni 10.000 tessere all’anno: 4,4 tra il 2007 e il 2016, 5,9 tra il 2017 e il 2021, 5,0 tra il 2022 e il 2025[^c-obj-tendance]. A questo tasso, 37.680 tessere corrispondono a circa 19 morti all’anno. Con il doppio dei tesserati — uno scenario che la nostra crescita attuale permette di ipotizzare in meno di vent’anni — si arriverebbe a quasi 40. Senza che nessuno abbia volato peggio.
+
+Il primo obiettivo è dunque fermare questo aumento meccanico: fare in modo che il numero di incidenti gravi e di decessi smetta di seguire l’andamento del numero di praticanti. Non è un obiettivo ambizioso. È il minimo. Ma è un primo segnale che le misure e le politiche di sicurezza danno risultati. Con una crescita del 4% all’anno, mantenere invariato il numero di incidenti richiede già che il rischio di ciascun pilota diminuisca di circa il 4% all’anno, ossia di un terzo in dieci anni[^c-obj-calcul].
+
+Questo criterio va letto su più anni, e non soltanto sui decessi. Lo abbiamo visto (vedi «Chi conta i nostri morti?»): con qualche decina di morti all’anno, uno scarto di tre o quattro decessi non dimostra nulla. Le circa 700 segnalazioni annuali di incidenti offrono una misura più solida. Tra il 2024 e il 2025 sono rimaste stabili, 728 e poi 721, mentre il numero di tessere aumentava di circa il 4%[^c-obj-declarations]. È incoraggiante, ma due anni non fanno una tendenza. E l’andamento dei decessi nel periodo 2017-2025, un calo di circa il 5% all’anno, non è statisticamente significativo[^c-obj-tendance]. Non sappiamo quindi ancora se abbiamo superato questo primo gradino. Fissare l’obiettivo significa darsi i mezzi per saperlo.
+
+### Secondo criterio: non vedere più gli stessi incidenti
+
+Il secondo criterio è più esigente. Riguarda la ripetizione degli incidenti per tipologia.
+
+Vedere un incidente riprodursi è davvero una constatazione di fallimento dei progetti di sicurezza. Un primo incidente può sorprendere. Il secondo, sullo stesso scenario, più difficilmente: lo sapevamo. Eppure i nostri incidenti si ripetono. Le chiusure vicino al suolo rappresentano 10 dei 23 decessi in parapendio dichiarati nel 2024 e nel 2025 (vedi «Conoscere i nostri incidenti»). Nel 2026, otto incidenti mortali sono ancora avvenuti in cross a seguito di chiusure vicine al suolo, senza estrazione del paracadute di emergenza (vedi «Chi conta i nostri morti?»).
+
+Gli stessi decolli, gli stessi atterraggi, le stesse conche ritornano nelle dichiarazioni anno dopo anno. L'obiettivo consiste allora nel seguire ciascuna grande famiglia di incidenti, quelle che la lettura TEM permette di descrivere, e nel fissarsi per ciascuna un risultato da raggiungere. Chiusure vicino al suolo, ammaraggi, dimenticanze di aggancio, atterraggi in deltaplano: per ciascuno scenario, quanti incidenti oggi, quanti previsti tra cinque anni. E ogni volta che un incidente si ripete su uno scenario già noto, la domanda da porsi non è più soltanto «cosa ha fatto il pilota?», ma «cosa abbiamo cambiato dal precedente?». Se la risposta è «nulla», il fallimento è innanzitutto quello del sistema.
+
+Questo criterio ha un vantaggio: obbliga a collegare ciascuna misura a uno scenario preciso. Una campagna sul paracadute di emergenza si giudica sulle chiusure vicino al suolo. Il giubbotto di salvataggio si giudica sugli ammaraggi. La segnaletica (balisage) di un atterraggio si giudica sugli incidenti di quel campo. È così che la mappatura, il database e il RETEX proposti in precedenza acquistano pieno senso: non servono soltanto a comprendere, servono a verificare.
+
+[^c-obj-licences]: Numero di tesserati FFVL dal 2023 al 2026, intranet federale (intranet.ffvl.fr), comunicato all’autore. Si tratta di tutte le tessere della federazione, e non soltanto dei piloti di parapendio.
+[^c-obj-tendance]: Elenco degli incidenti mortali di tesserati FFVL tenuto dall’associazione SecuParapente in collaborazione con la FFVL, scheda «Evolution DC», consultato il 30 ottobre 2026: https://docs.google.com/spreadsheets/d/1wxVhd0yYPexm0K1kTjykO-dWz9CoVrVmmgAS2jh-m3Y. Decessi in parapendio rapportati al numero di tessere; medie e tendenza calcolate dall’autore. L’anno 2026, ancora incompleto, non è conteggiato in queste medie.
+[^c-obj-calcul]: Con il 4% di praticanti in più ogni anno, se ne hanno 1,04¹⁰, ossia circa 1,48 volte in più dopo dieci anni. Per mantenere lo stesso numero di incidenti, il rischio di ciascun pilota deve quindi essere diviso per 1,48, vale a dire diminuire di circa un terzo. Calcolo dell’autore.
+[^c-obj-declarations]: Esportazioni delle segnalazioni di incidenti dei tesserati FFVL per il 2024 e il 2025, comunicate all’autore, tutte le pratiche incluse. Tessere: 34.744 nel 2024 e 36.189 nel 2025 (vedi la nota sugli effettivi). Le segnalazioni passano così da circa il 2,1% al 2,0% delle tessere. Calcoli dell’autore.

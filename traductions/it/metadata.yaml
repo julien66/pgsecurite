@@ -1,0 +1,44 @@
+---
+# Métadonnées de la traduction (it). Seuls le titre, la langue, la licence et les chemins de couverture diffèrent du fichier français.
+title: "Sicurezza in parapendio"
+subtitle: "A nostro rischio e pericolo?"
+author: "Julien Garcia"
+rights: "© 2026 Julien Garcia. Licenza CC BY-NC-ND 4.0: https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it"
+lang: it-IT
+subject: "Sicurezza in parapendio: incidenti, statistiche, miti e cultura della sicurezza"
+keywords:
+  - "parapendio"
+  - "sicurezza"
+  - "incidenti"
+  - "volo libero"
+  - "cultura della sicurezza"
+documentclass: book
+classoption:
+  - openany
+papersize: a5
+geometry:
+  - margin=2cm
+mainfont: "DejaVu Serif"
+toc: true
+toc-depth: 2
+toc-title: "Indice"
+# Couverture en première page du PDF et quatrième de couverture en dernière page (build/it/couverture.pdf, produite par `make couverture LANGUE=it`).
+header-includes:
+  - |
+    ```{=latex}
+    \usepackage{graphicx}
+    \setlength{\emergencystretch}{3em}
+    \usepackage{fancyhdr}
+    \pagestyle{fancy}
+    \fancyhf{}
+    \renewcommand{\chaptermark}[1]{\markboth{#1}{#1}}
+    \renewcommand{\headrulewidth}{0pt}
+    \fancyhead[LE]{\small\thepage\hspace{1.5em}\itshape Sicurezza in parapendio}
+    \fancyhead[RO]{\small\itshape\nouppercase{\rightmark}\hspace{1.5em}\upshape\thepage}
+    \AtBeginDocument{\newgeometry{margin=0pt}\thispagestyle{empty}%
+      \noindent\includegraphics[width=\paperwidth,height=\paperheight]{build/it/couverture.pdf}%
+      \restoregeometry\clearpage}
+    \AtEndDocument{\clearpage\newgeometry{margin=0pt}\thispagestyle{empty}%
+      \noindent\includegraphics[width=\paperwidth,height=\paperheight]{build/it/quatrieme.pdf}}
+    ```
+---

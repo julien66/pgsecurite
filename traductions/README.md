@@ -1,6 +1,6 @@
 # Traductions
 
-Le livre est traduit en anglais (`en/`), en allemand (`de/`), en espagnol (`es/`) et en persan (`fa/`). Le français, à la racine du dépôt, reste la version de référence : une traduction suit toujours le texte français, jamais l'inverse.
+Le livre est traduit en anglais (`en/`), en allemand (`de/`), en espagnol (`es/`), en italien (`it/`) et en persan (`fa/`). Le français, à la racine du dépôt, reste la version de référence : une traduction suit toujours le texte français, jamais l'inverse.
 
 ## Organisation
 
@@ -16,6 +16,7 @@ traductions/
     couverture/                 couverture.svg (titre traduit) et quatrieme.txt
   de/  (idem)
   es/  (idem)
+  it/  (idem)
   fa/  (idem, plus fonts/ et deux feuilles de style : voir « Le persan » plus bas)
 ```
 
@@ -27,10 +28,14 @@ Les fichiers gardent **les mêmes noms qu'en français** (`12-mythe-2.md` reste 
 make pdf LANGUE=en     # build/en/livre.pdf
 make epub LANGUE=de    # build/de/livre.epub
 make all LANGUE=es     # PDF, EPUB et HTML en espagnol, dans build/es/
-make traductions       # les trois langues
+make traductions       # toutes les traductions
 ```
 
-Une traduction en cours se compile quand même : seuls les chapitres déjà présents sont assemblés. Sur GitHub, chaque PR et chaque envoi sur `main` compile aussi les trois traductions (artefact « livre », dossiers `en/`, `de/`, `es/`).
+Une traduction en cours se compile quand même : seuls les chapitres déjà présents sont assemblés. Sur GitHub, chaque PR et chaque envoi sur `main` compile aussi les traductions (artefact « livre », un dossier par langue).
+
+## L’italien
+
+La traduction italienne est l’œuvre de Mario José Marescalchi, crédité dans `it/liminaire/colophon.md`. C’est une traduction humaine, complète (glossaire, remerciements et quatrième de couverture compris) : comme pour le persan, elle n’a ni encadré d’avertissement ni message sur le site. Les schémas restent ceux de l’original, dans `images/`.
 
 ## Le persan
 
