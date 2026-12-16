@@ -18,7 +18,7 @@ Per comodità, questo libro si riferisce al pilota per lo più al maschile. Si r
 
 **Traduzione.** Questa edizione italiana è una traduzione dell'originale francese *Sécurité en parapente. À nos risques et périls ?*, pubblicata con l'accordo dell'autore. I dati della federazione francese (FFVL) e delle altre fonti sono riprodotti senza modifiche.
 
-Traduzione di: Mario José Marescalchi
+Traduzione di: Mario Josè Marescalchi
 
 Chi trova un errore o una formulazione poco felice è invitato a proporre una correzione: <https://github.com/julien66/pgsecurite>
 

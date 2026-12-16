@@ -153,7 +153,7 @@ PAGES = {
         "navigation": "Lingue",
         "suggestion": "Questo libro è disponibile anche in italiano.",
         "suggestion_lien": "Leggilo in italiano",
-        "traduction": "Traduzione: Mario José Marescalchi",
+        "traduction": "Traduzione: Mario Josè Marescalchi",
     },
     "fa": {
         "nom": "فارسی",
