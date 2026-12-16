@@ -102,6 +102,8 @@ PAGES = {
         "navigation": "Sprachen",
         "suggestion": "Dieses Buch gibt es auch auf Deutsch.",
         "suggestion_lien": "Auf Deutsch lesen",
+        # Ligne sous le nom de l'auteur sur la page d'accueil (traducteur ou relecteur crédité dans le colophon).
+        "traduction": "Übersetzung durchgesehen von: Mike Naismith",
     },
     "es": {
         "nom": "Español",
@@ -151,6 +153,7 @@ PAGES = {
         "navigation": "Lingue",
         "suggestion": "Questo libro è disponibile anche in italiano.",
         "suggestion_lien": "Leggilo in italiano",
+        "traduction": "Traduzione: Mario José Marescalchi",
     },
     "fa": {
         "nom": "فارسی",
@@ -177,6 +180,7 @@ PAGES = {
         "suggestion": "این کتاب به فارسی هم در دسترس است.",
         "suggestion_lien": "خواندن به فارسی",
         "auteur": "ژولین گارسیا",
+        "traduction": "ترجمه: سهیل باریکانی و کلودبیس (Cloudbase)",
     },
 }
 
@@ -584,6 +588,8 @@ def page(langue):
   </script>
 """
 
+    traduction = f'      <p class="traduction">{e(p["traduction"])}</p>\n' if p.get("traduction") else ""
+
     verification = f'  <meta name="google-site-verification" content="{GOOGLE_VERIFICATION}">\n' if langue == "fr" else ""
 
     return f"""<!doctype html>
@@ -615,7 +621,7 @@ def page(langue):
       <h1>{e(p["titre"])}</h1>
       <p class="sous-titre">{e(p["sous_titre"])}</p>
       <p class="auteur">{e(p.get("auteur", "Julien Garcia"))}</p>
-      <p>{e(p["presentation"])}</p>
+{traduction}      <p>{e(p["presentation"])}</p>
 {avertissement}      <div class="actions">
         <a class="principal" href="livre.html" data-goatcounter-click="lecture-en-ligne-{langue}" data-goatcounter-title="{e(p["lire"])} ({langue})">{e(p["lire"])}</a>
         <a href="livre.pdf" download="{e(p["fichier"])}.pdf" data-goatcounter-click="telechargement-pdf-{langue}" data-goatcounter-title="PDF ({langue})">{e(p["pdf"])}</a>

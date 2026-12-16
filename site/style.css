@@ -7,6 +7,9 @@ img { width: 100%; height: auto; border-radius: 4px; box-shadow: 0 12px 40px rgb
 h1 { font-size: 2.2rem; line-height: 1.2; margin: 0 0 .2em; }
 .sous-titre { font-style: italic; font-size: 1.4rem; color: var(--accent); margin: 0 0 .6em; }
 .auteur { color: var(--accent); letter-spacing: .12em; text-transform: uppercase; font-family: "DejaVu Sans", Arial, sans-serif; font-size: .9rem; margin: 0 0 1.5em; }
+/* Traducteur, sur la ligne sous le nom de l'auteur (pages traduites par une personne). */
+.auteur:has(+ .traduction) { margin-bottom: .2em; }
+.traduction { font-family: "DejaVu Sans", Arial, sans-serif; font-size: .9rem; margin: 0 0 1.5em; }
 p { color: var(--doux); }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 1.5em 0; }
 .actions a { font-family: "DejaVu Sans", Arial, sans-serif; text-decoration: none; padding: 12px 20px; border-radius: 6px; border: 1px solid var(--accent); color: var(--accent); }
@@ -29,7 +32,7 @@ nav.langues a[aria-current="page"] { color: var(--accent); border-bottom-color: 
 /* Persan (fa), écrit de droite à gauche : police Vazirmatn (fournie avec le site dans fa/fonts/), pas d'italique ni d'espacement des lettres, filet du message à droite. */
 @font-face { font-family: "Vazirmatn"; src: url("fa/fonts/Vazirmatn-Regular.woff2") format("woff2"), url("fa/fonts/Vazirmatn-Regular.ttf") format("truetype"); font-weight: normal; font-display: swap; }
 @font-face { font-family: "Vazirmatn"; src: url("fa/fonts/Vazirmatn-Bold.woff2") format("woff2"), url("fa/fonts/Vazirmatn-Bold.ttf") format("truetype"); font-weight: bold; font-display: swap; }
-:lang(fa), [dir="rtl"] .actions a, [dir="rtl"] .auteur, [dir="rtl"] nav.langues a:not([lang]) { font-family: "Vazirmatn", Tahoma, sans-serif; }
+:lang(fa), [dir="rtl"] .actions a, [dir="rtl"] .auteur, [dir="rtl"] .traduction, [dir="rtl"] nav.langues a:not([lang]) { font-family: "Vazirmatn", Tahoma, sans-serif; }
 [dir="rtl"] body { line-height: 1.9; }
 [dir="rtl"] .sous-titre { font-style: normal; }
 [dir="rtl"] .auteur { letter-spacing: 0; text-transform: none; }
