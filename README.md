@@ -79,7 +79,7 @@ Le site est servi par GitHub Pages sur `securite.jugarcia.fr`. GitHub Pages n'ac
 La suite de l'adresse est conservée (`safety.jugarcia.fr/livre.pdf` mène à `securite.jugarcia.fr/en/livre.pdf`). Les redirections sont faites par l'hébergement web OVH de `jugarcia.fr`, qui fournit aussi le certificat HTTPS :
 
 1. Déposer par FTP le fichier `site/sous-domaines/.htaccess` dans un nouveau dossier `sous-domaines/` de l'hébergement.
-2. Dans l'espace client OVH, **Hébergements > Multisite > Ajouter un domaine ou sous-domaine**, pour chacun des cinq sous-domaines : dossier racine `sous-domaines`, cocher **SSL** et laisser OVH **créer l'entrée DNS** (enregistrements A `5.135.23.164` et AAAA `2001:41d0:301::100`).
+2. Dans l'espace client OVH (interface de novembre 2026), **Web Cloud > Hébergements web**, choisir l'hébergement, onglet **Mes sites**, bouton **Ajouter un site**, pour chacun des cinq sous-domaines : dossier racine `sous-domaines`, **Nom de domaine OVHcloud existant**, domaine `jugarcia.fr` avec **Créer un sous-domaine** coché, puis **Configuration DNS automatique** (enregistrements A et AAAA) et **Sans module pré-installé**.
 3. Une fois les cinq ajoutés, **Hébergements > Informations générales > Certificat SSL > Régénérer** si le certificat n'inclut pas encore les nouveaux noms.
 
 Chaque page indique `securite.jugarcia.fr` comme adresse de référence (`rel="canonical"` et `hreflang` absolus dans `site/pages.py`), pour que les moteurs de recherche ne voient pas de doublons.
