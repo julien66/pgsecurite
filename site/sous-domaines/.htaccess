@@ -17,6 +17,9 @@ RewriteRule ^(.*)$ https://securite.jugarcia.fr/de/$1 [R=301,L]
 RewriteCond %{HTTP_HOST} ^seguridad\.jugarcia\.fr$ [NC]
 RewriteRule ^(.*)$ https://securite.jugarcia.fr/es/$1 [R=301,L]
 
+RewriteCond %{HTTP_HOST} ^sicurezza\.jugarcia\.fr$ [NC]
+RewriteRule ^(.*)$ https://securite.jugarcia.fr/it/$1 [R=301,L]
+
 RewriteCond %{HTTP_HOST} ^amniat\.jugarcia\.fr$ [NC]
 RewriteRule ^(.*)$ https://securite.jugarcia.fr/fa/$1 [R=301,L]
 

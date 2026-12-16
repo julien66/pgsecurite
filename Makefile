@@ -4,11 +4,11 @@
 #   make html       -> build/livre.html
 #   make couverture -> couverture et quatrième de couverture en PNG et PDF (nécessite rsvg-convert et python3)
 #   make favicon    -> favicons du site dans build/favicon/ (nécessite rsvg-convert et python3)
-#   make site       -> build/site/ : pages d'accueil (FR, EN, DE, ES, FA), lecture en ligne, PDF et EPUB,
+#   make site       -> build/site/ : pages d'accueil (FR, EN, DE, ES, IT, FA), lecture en ligne, PDF et EPUB,
 #                      robots.txt, sitemap.xml, 404.html et images de partage (nécessite cwebp)
 #   make            -> le PDF, l'EPUB et le HTML
 #
-# Traductions : ajouter LANGUE=en, LANGUE=de, LANGUE=es ou LANGUE=fa à n'importe quelle
+# Traductions : ajouter LANGUE=en, LANGUE=de, LANGUE=es, LANGUE=it ou LANGUE=fa à n'importe quelle
 # commande de livre (pdf, epub, html, couverture, all). Les sources sont lues
 # dans traductions/<langue>/ et le résultat va dans build/<langue>/.
 #   make pdf LANGUE=en  -> build/en/livre.pdf
@@ -22,7 +22,7 @@
 GOATCOUNTER ?=
 
 LANGUE    ?= fr
-LANGUES   := en de es fa
+LANGUES   := en de es it fa
 
 ifeq ($(LANGUE),fr)
 SOURCE    := .
