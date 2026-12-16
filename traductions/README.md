@@ -35,7 +35,7 @@ Une traduction en cours se compile quand même : seuls les chapitres déjà pré
 
 ## L’italien
 
-La traduction italienne est l’œuvre de Mario José Marescalchi, crédité dans `it/liminaire/colophon.md`. C’est une traduction humaine, complète (glossaire, remerciements et quatrième de couverture compris) : comme pour le persan, elle n’a ni encadré d’avertissement ni message sur le site. Les schémas restent ceux de l’original, dans `images/`.
+La traduction italienne est l’œuvre de Mario Josè Marescalchi, crédité dans `it/liminaire/colophon.md`. C’est une traduction humaine, complète (glossaire, remerciements et quatrième de couverture compris) : comme pour le persan, elle n’a ni encadré d’avertissement ni message sur le site. Les schémas restent ceux de l’original, dans `images/`.
 
 ## Le persan
 
