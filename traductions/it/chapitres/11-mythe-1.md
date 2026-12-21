@@ -36,9 +36,7 @@ I piloti vanno in aria per giocare. Rari sono i praticanti che si impegnano per 
 
 Se a questo mezzo aereo già così specifico si aggiunge l'aspetto del confronto agonistico (*Agon* – fare la gara con i concorrenti) o un aspetto di mimetismo (*Mimicry* – imitare gli altri), è difficile immaginare un'attività in cui il rischio di perdere la vita sia del tutto assente.
 
-Ciò che facciamo, in realtà, è muoverci in un ambiente parzialmente illeggibile dove la vertigine, la casualità e l'esposizione al rischio sono intrinseche alla logica interna del gioco. Il parapendio non è un'attività fondamentalmente "sicura".
-
-ed è una libertà straordinaria poterla assumere e praticare.
+Ciò che facciamo, in realtà, è muoverci in un ambiente parzialmente illeggibile dove la vertigine, la casualità e l'esposizione al rischio sono intrinseche alla logica interna del gioco. Il parapendio non è un'attività fondamentalmente "sicura" ed è una libertà straordinaria poterla assumere e praticare.
 
 Avendo letto più volte Bastien Soulé[^3], comprendo che la nozione di "sport a rischio" sia piuttosto flessibile. Tuttavia, tirando le somme, la nostra disciplina sportiva rientra in tutti i criteri di classificazione del rischio definiti dagli autori che si sono dedicati al difficile compito di categorizzare le varie attività. Non vi è alcun dubbio che il parapendio li soddisfi tutti.
 
