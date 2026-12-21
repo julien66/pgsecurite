@@ -4,11 +4,11 @@
 #   make html       -> build/livre.html
 #   make couverture -> couverture et quatrième de couverture en PNG et PDF (nécessite rsvg-convert et python3)
 #   make favicon    -> favicons du site dans build/favicon/ (nécessite rsvg-convert et python3)
-#   make site       -> build/site/ : pages d'accueil (FR, EN, DE, ES, IT, FA), lecture en ligne, PDF et EPUB,
+#   make site       -> build/site/ : pages d'accueil (FR, EN, DE, ES, IT, NL, FA), lecture en ligne, PDF et EPUB,
 #                      robots.txt, sitemap.xml, 404.html et images de partage (nécessite cwebp)
 #   make            -> le PDF, l'EPUB et le HTML
 #
-# Traductions : ajouter LANGUE=en, LANGUE=de, LANGUE=es, LANGUE=it ou LANGUE=fa à n'importe quelle
+# Traductions : ajouter LANGUE=en, LANGUE=de, LANGUE=es, LANGUE=it, LANGUE=nl ou LANGUE=fa à n'importe quelle
 # commande de livre (pdf, epub, html, couverture, all). Les sources sont lues
 # dans traductions/<langue>/ et le résultat va dans build/<langue>/.
 #   make pdf LANGUE=en  -> build/en/livre.pdf
@@ -22,7 +22,7 @@
 GOATCOUNTER ?=
 
 LANGUE    ?= fr
-LANGUES   := en de es it fa
+LANGUES   := en de es it nl fa
 
 ifeq ($(LANGUE),fr)
 SOURCE    := .
@@ -115,7 +115,7 @@ og: couverture
 # (html-site), images en WebP (nécessite cwebp, paquet libwebp-tools), PDF et EPUB.
 site: all favicon traductions site-html
 	rm -rf build/site
-	mkdir -p build/site/images/fa
+	mkdir -p build/site/images/fa build/site/images/nl
 	python3 site/pages.py build/site
 	cp site/style.css build/couverture.png build/og.png build/livre.pdf build/livre.epub build/site/
 	cp build/site-livre.html build/site/livre.html
@@ -123,7 +123,7 @@ site: all favicon traductions site-html
 	for l in $(LANGUES); do cp build/$$l/couverture.png build/$$l/og.png build/$$l/livre.pdf build/$$l/livre.epub build/site/$$l/ && cp build/$$l/site-livre.html build/site/$$l/livre.html || exit 1; done
 	cwebp -quiet -q 82 -resize 600 0 build/couverture.png -o build/site/couverture.webp
 	for l in $(LANGUES); do cwebp -quiet -q 82 -resize 600 0 build/$$l/couverture.png -o build/site/$$l/couverture.webp || exit 1; done
-	for i in images/*.png images/fa/*.png; do cwebp -quiet -q 82 $$i -o build/site/$${i%.png}.webp || exit 1; done
+	for i in images/*.png images/fa/*.png images/nl/*.png; do cwebp -quiet -q 82 $$i -o build/site/$${i%.png}.webp || exit 1; done
 	cp traductions/fa/livre.css build/site/fa/
 	mkdir -p build/site/fa/fonts
 	cp traductions/fa/fonts/Vazirmatn-Regular.woff2 traductions/fa/fonts/Vazirmatn-Bold.woff2 traductions/fa/fonts/Vazirmatn-Regular.ttf traductions/fa/fonts/Vazirmatn-Bold.ttf build/site/fa/fonts/
