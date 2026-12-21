@@ -16,7 +16,7 @@ import struct
 import sys
 
 # Ordre d'affichage du sélecteur de langue.
-LANGUES = ["fr", "en", "de", "es", "it", "fa"]
+LANGUES = ["fr", "en", "de", "es", "it", "nl", "fa"]
 
 # Langues écrites de droite à gauche : la page reçoit dir="rtl".
 RTL = {"fa"}
@@ -154,6 +154,32 @@ PAGES = {
         "suggestion": "Questo libro è disponibile anche in italiano.",
         "suggestion_lien": "Leggilo in italiano",
         "traduction": "Traduzione: Mario Josè Marescalchi",
+    },
+    "nl": {
+        "nom": "Nederlands",
+        "titre": "Veiligheid in het paragliden",
+        "sous_titre": "Op eigen risico en gevaar?",
+        "description": "Ongevallen, statistieken, mythen en veiligheidscultuur in het paragliden: een gratis boek van Julien Garcia, piloot, coach en ongevallenonderzoeker.",
+        "titre_lecture": "Veiligheid in het paragliden: het boek online lezen",
+        "description_lecture": "Lees gratis online Veiligheid in het paragliden, het boek van Julien Garcia over onze ongevallen, hun cijfers en de overtuigingen van onze gemeenschap.",
+        "locale": "nl_NL",
+        "gratuit": "Gratis boek",
+        "accueil": "Home",
+        "introuvable": "Deze pagina bestaat niet.",
+        "image_alt": "Omslag van het boek Veiligheid in het paragliden: een paraglider boven de bergen bij schemering",
+        "presentation": "Dit boek is geen vlieghandboek. Het is een blik op onze gemeenschap en op de manier waarop zij over veiligheid denkt, geschreven door een piloot, coach en ongevallenonderzoeker. Het is gratis, om online te lezen of te downloaden.",
+        "lire": "Online lezen",
+        "pdf": "PDF downloaden",
+        "epub": "EPUB downloaden",
+        "fichier": "Veiligheid in het paragliden - Op eigen risico en gevaar",
+        # Traduction faite avec l'aide de l'IA par un pilote néerlandais, relecture par des pilotes néerlandophones en cours.
+        "traductions": "Deze Nederlandse vertaling is gemaakt door Egbert Heuvelman, paraglidingpiloot, met behulp van kunstmatige intelligentie. Ze wordt nog nagelezen door Nederlandstalige piloten. Ziet u een fout, of wilt u helpen met nalezen? Schrijf Julien: ",
+        "licence": 'Verspreid onder de licentie <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.nl">CC BY-NC-ND 4.0</a>: u mag het vrij delen met vermelding van de auteur, zonder commercieel gebruik en zonder wijzigingen.',
+        "autres": "Dit boek is ook beschikbaar in",
+        "navigation": "Talen",
+        "suggestion": "Dit boek is ook beschikbaar in het Nederlands.",
+        "suggestion_lien": "Lees het in het Nederlands",
+        "traduction": "Vertaling: Egbert Heuvelman",
     },
     "fa": {
         "nom": "فارسی",
@@ -394,7 +420,7 @@ def images_lecture(fichier, langue):
         prefixe = "images/" if langue == "fr" else "../images/"
         return f'src="{prefixe}{nom}.webp" width="{largeur}" height="{hauteur}" loading="lazy" decoding="async"'
 
-    texte, n = re.subn(r'src="\.\./images/((?:fa/)?[a-z0-9-]+)\.png"', remplacer, texte)
+    texte, n = re.subn(r'src="\.\./images/((?:(?:fa|nl)/)?[a-z0-9-]+)\.png"', remplacer, texte)
     with open(fichier, "w", encoding="utf-8") as f:
         f.write(texte)
     print(f"{fichier} : {n} image(s)", file=sys.stderr)

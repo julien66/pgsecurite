@@ -9,9 +9,9 @@ chapitres/   un fichier Markdown par chapitre, dans l'ordre de lecture (00, 01, 
 images/      les illustrations extraites de l'export
 liminaire/   pages hors chapitres : licence et mentions (au début), glossaire et remerciements (à la fin)
 couverture/  la couverture (SVG) et la quatrième de couverture (texte dans quatrieme.txt, photo auteur.jpg)
-site/        le site de lecture : pages.py génère les pages d'accueil des six langues (textes dans PAGES), style.css
+site/        le site de lecture : pages.py génère les pages d'accueil des sept langues (textes dans PAGES), style.css
 notes/       éléments de travail, hors du livre compilé
-traductions/ les éditions anglaise (en/), allemande (de/), espagnole (es/), italienne (it/) et persane (fa/), et le glossaire terminologique commun
+traductions/ les éditions anglaise (en/), allemande (de/), espagnole (es/), italienne (it/), néerlandaise (nl/) et persane (fa/), et le glossaire terminologique commun
 metadata.yaml  titre, auteur, langue et mise en page pour Pandoc
 Makefile     commandes de compilation
 ```
@@ -30,8 +30,8 @@ make epub   # build/livre.epub
 make html   # build/livre.html
 make        # les trois
 make site   # build/site/ : page d'accueil, lecture en ligne, PDF et EPUB
-make pdf LANGUE=en   # une traduction : build/en/livre.pdf (de même avec de, es, it ou fa)
-make traductions     # PDF, EPUB et HTML des cinq traductions
+make pdf LANGUE=en   # une traduction : build/en/livre.pdf (de même avec de, es, it, nl ou fa)
+make traductions     # PDF, EPUB et HTML des six traductions
 ```
 
 La couverture est produite à partir de `couverture/couverture.svg` avec `rsvg-convert` (paquet `librsvg`). Elle sert de première page au PDF et de couverture à l'EPUB.
@@ -52,9 +52,9 @@ Le livre est publié sous licence [Creative Commons BY-NC-ND 4.0](https://creati
 
 ## Site de lecture
 
-À chaque envoi sur `main`, GitHub construit un petit site (`build/site/`) : une page d'accueil avec la couverture, le livre à lire en ligne, et les liens pour télécharger le PDF et l'EPUB, en français à la racine et en traduction dans `en/`, `de/`, `es/`, `it/` et `fa/`. La page persane est écrite de droite à gauche (`dir="rtl"`) avec la police Vazirmatn, copiée dans `fa/fonts/`.
+À chaque envoi sur `main`, GitHub construit un petit site (`build/site/`) : une page d'accueil avec la couverture, le livre à lire en ligne, et les liens pour télécharger le PDF et l'EPUB, en français à la racine et en traduction dans `en/`, `de/`, `es/`, `it/`, `nl/` et `fa/`. La page persane est écrite de droite à gauche (`dir="rtl"`) avec la police Vazirmatn, copiée dans `fa/fonts/`.
 
-Chaque page porte un sélecteur de langue en haut à droite et rappelle les autres langues sous les boutons. Chaque page traduite automatiquement (anglais, allemand, espagnol) affiche un message dans sa langue, sous la présentation sur la page d'accueil et en bandeau en tête de la lecture en ligne : les traductions actuelles sont automatiques, de vraies traductions par des pilotes de la communauté sont en cours, le lecteur peut attendre cette meilleure version, et l'adresse de contact pour participer. Sur la page française, un lecteur dont le navigateur est réglé en anglais, en allemand, en espagnol, en italien ou en persan voit un bandeau qui lui propose sa langue ; il n'est jamais redirigé d'office, et le bandeau ne revient plus une fois fermé. Les textes des pages d'accueil sont dans `site/pages.py`.
+Chaque page porte un sélecteur de langue en haut à droite et rappelle les autres langues sous les boutons. Chaque page traduite automatiquement ou avec l'aide de l'IA (anglais, allemand, espagnol, néerlandais) affiche un message dans sa langue, sous la présentation sur la page d'accueil et en bandeau en tête de la lecture en ligne : les traductions actuelles sont automatiques, de vraies traductions par des pilotes de la communauté sont en cours, le lecteur peut attendre cette meilleure version, et l'adresse de contact pour participer. Sur la page française, un lecteur dont le navigateur est réglé en anglais, en allemand, en espagnol, en italien, en néerlandais ou en persan voit un bandeau qui lui propose sa langue ; il n'est jamais redirigé d'office, et le bandeau ne revient plus une fois fermé. Les textes des pages d'accueil sont dans `site/pages.py`.
 
 La mise en ligne sur GitHub Pages est désactivée par défaut. Pour l'activer :
 
@@ -74,13 +74,14 @@ Le site est servi par GitHub Pages sur `securite.jugarcia.fr`. GitHub Pages n'ac
 | `sicherheit.jugarcia.fr` | `https://securite.jugarcia.fr/de/` |
 | `seguridad.jugarcia.fr` | `https://securite.jugarcia.fr/es/` |
 | `sicurezza.jugarcia.fr` | `https://securite.jugarcia.fr/it/` |
+| `veiligheid.jugarcia.fr` | `https://securite.jugarcia.fr/nl/` |
 | `amniat.jugarcia.fr` (امنیت, « sécurité ») | `https://securite.jugarcia.fr/fa/` |
 
 La suite de l'adresse est conservée (`safety.jugarcia.fr/livre.pdf` mène à `securite.jugarcia.fr/en/livre.pdf`). Les redirections sont faites par l'hébergement web OVH de `jugarcia.fr`, qui fournit aussi le certificat HTTPS :
 
 1. Déposer par FTP le fichier `site/sous-domaines/.htaccess` dans un nouveau dossier `sous-domaines/` de l'hébergement.
-2. Dans l'espace client OVH (interface de novembre 2026), **Web Cloud > Hébergements web**, choisir l'hébergement, onglet **Mes sites**, bouton **Ajouter un site**, pour chacun des cinq sous-domaines : dossier racine `sous-domaines`, **Nom de domaine OVHcloud existant**, domaine `jugarcia.fr` avec **Créer un sous-domaine** coché, puis **Configuration DNS automatique** (enregistrements A et AAAA) et **Sans module pré-installé**.
-3. Une fois les cinq ajoutés, **Hébergements > Informations générales > Certificat SSL > Régénérer** si le certificat n'inclut pas encore les nouveaux noms.
+2. Dans l'espace client OVH (interface de novembre 2026), **Web Cloud > Hébergements web**, choisir l'hébergement, onglet **Mes sites**, bouton **Ajouter un site**, pour chacun des six sous-domaines : dossier racine `sous-domaines`, **Nom de domaine OVHcloud existant**, domaine `jugarcia.fr` avec **Créer un sous-domaine** coché, puis **Configuration DNS automatique** (enregistrements A et AAAA) et **Sans module pré-installé**.
+3. Une fois les six ajoutés, **Hébergements > Informations générales > Certificat SSL > Régénérer** si le certificat n'inclut pas encore les nouveaux noms.
 
 Chaque page indique `securite.jugarcia.fr` comme adresse de référence (`rel="canonical"` et `hreflang` absolus dans `site/pages.py`), pour que les moteurs de recherche ne voient pas de doublons.
 
@@ -88,7 +89,7 @@ Chaque page indique `securite.jugarcia.fr` comme adresse de référence (`rel="c
 
 `site/pages.py` produit aussi ce qui sert aux moteurs de recherche et aux partages :
 
-- sur chaque page d'accueil et chaque lecture en ligne : titre et description propres, `canonical` et `hreflang` absolus vers les six langues, balises Open Graph et Twitter avec une image de partage par langue (`og.png`, 1200 × 630, produite par `make og`) ;
+- sur chaque page d'accueil et chaque lecture en ligne : titre et description propres, `canonical` et `hreflang` absolus vers les sept langues, balises Open Graph et Twitter avec une image de partage par langue (`og.png`, 1200 × 630, produite par `make og`) ;
 - sur chaque page d'accueil : les données structurées du livre (JSON-LD `Book`), avec ses formats et ses traductions ;
 - `robots.txt`, `sitemap.xml` (pages d'accueil, lectures en ligne et PDF) et `404.html`.
 

@@ -1,6 +1,6 @@
 # Traductions
 
-Le livre est traduit en anglais (`en/`), en allemand (`de/`), en espagnol (`es/`), en italien (`it/`) et en persan (`fa/`). Le français, à la racine du dépôt, reste la version de référence : une traduction suit toujours le texte français, jamais l'inverse.
+Le livre est traduit en anglais (`en/`), en allemand (`de/`), en espagnol (`es/`), en italien (`it/`), en néerlandais (`nl/`) et en persan (`fa/`). Le français, à la racine du dépôt, reste la version de référence : une traduction suit toujours le texte français, jamais l'inverse.
 
 ## Organisation
 
@@ -17,6 +17,7 @@ traductions/
   de/  (idem)
   es/  (idem)
   it/  (idem)
+  nl/  (idem, plus liminaire/avertissement.md)
   fa/  (idem, plus fonts/ et deux feuilles de style : voir « Le persan » plus bas)
 ```
 
@@ -36,6 +37,10 @@ Une traduction en cours se compile quand même : seuls les chapitres déjà pré
 ## L’italien
 
 La traduction italienne est l’œuvre de Mario Josè Marescalchi, crédité dans `it/liminaire/colophon.md`. C’est une traduction humaine, complète (glossaire, remerciements et quatrième de couverture compris) : comme pour le persan, elle n’a ni encadré d’avertissement ni message sur le site. Les schémas restent ceux de l’original, dans `images/`.
+
+## Le néerlandais
+
+La traduction néerlandaise est l’œuvre d’Egbert Heuvelman, pilote et membre de la commission de sécurité de la KNVvL (fédération néerlandaise), crédité dans `nl/liminaire/colophon.md` et sur la page d’accueil. Elle a été faite directement depuis le français avec l’aide de l’IA, et elle est en cours de relecture par des pilotes néerlandophones : elle a donc un encadré (`nl/liminaire/avertissement.md`) et un message sur le site, qui le disent et invitent à aider. Les trois schémas ont été traduits par Egbert (`images/nl/`), y compris l’infographie du voyage du héros, avec l’accord de Florent Salem.
 
 ## Le persan
 
