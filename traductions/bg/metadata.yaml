@@ -1,0 +1,44 @@
+---
+# Métadonnées de la traduction (bg). Seuls le titre, la langue, la licence et les chemins de couverture diffèrent du fichier français.
+title: "Безопасност в парапланеризма"
+subtitle: "На наш собствен риск?"
+author: "Жюлиен Гарсия"
+rights: "© 2026 Julien Garcia. Лиценз CC BY-NC-ND 4.0: https://creativecommons.org/licenses/by-nc-nd/4.0/deed.bg"
+lang: bg-BG
+subject: "Безопасност в парапланеризма: произшествия, статистика, митове и култура на безопасност"
+keywords:
+  - "парапланеризъм"
+  - "безопасност"
+  - "произшествия"
+  - "свободно летене"
+  - "култура на безопасност"
+documentclass: book
+classoption:
+  - openany
+papersize: a5
+geometry:
+  - margin=2cm
+mainfont: "DejaVu Serif"
+toc: true
+toc-depth: 2
+toc-title: "Съдържание"
+# Couverture en première page du PDF et quatrième de couverture en dernière page (build/bg/couverture.pdf, produite par `make couverture LANGUE=bg`).
+header-includes:
+  - |
+    ```{=latex}
+    \usepackage{graphicx}
+    \setlength{\emergencystretch}{3em}
+    \usepackage{fancyhdr}
+    \pagestyle{fancy}
+    \fancyhf{}
+    \renewcommand{\chaptermark}[1]{\markboth{#1}{#1}}
+    \renewcommand{\headrulewidth}{0pt}
+    \fancyhead[LE]{\small\thepage\hspace{1.5em}\itshape Безопасност в парапланеризма}
+    \fancyhead[RO]{\small\itshape\nouppercase{\rightmark}\hspace{1.5em}\upshape\thepage}
+    \AtBeginDocument{\newgeometry{margin=0pt}\thispagestyle{empty}%
+      \noindent\includegraphics[width=\paperwidth,height=\paperheight]{build/bg/couverture.pdf}%
+      \restoregeometry\clearpage}
+    \AtEndDocument{\clearpage\newgeometry{margin=0pt}\thispagestyle{empty}%
+      \noindent\includegraphics[width=\paperwidth,height=\paperheight]{build/bg/quatrieme.pdf}}
+    ```
+---

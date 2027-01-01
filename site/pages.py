@@ -16,7 +16,7 @@ import struct
 import sys
 
 # Ordre d'affichage du sélecteur de langue.
-LANGUES = ["fr", "en", "de", "es", "it", "nl", "fa"]
+LANGUES = ["fr", "en", "de", "es", "it", "nl", "bg", "fa"]
 
 # Langues écrites de droite à gauche : la page reçoit dir="rtl".
 RTL = {"fa"}
@@ -180,6 +180,32 @@ PAGES = {
         "suggestion": "Dit boek is ook beschikbaar in het Nederlands.",
         "suggestion_lien": "Lees het in het Nederlands",
         "traduction": "Vertaling: Egbert Heuvelman",
+    },
+    "bg": {
+        "nom": "Български",
+        "titre": "Безопасност в парапланеризма",
+        "sous_titre": "На наш собствен риск?",
+        "description": "Произшествия, статистика, митове и култура на безопасност в парапланеризма: безплатна книга от Жюлиен Гарсия, пилот, треньор и разследващ произшествия.",
+        "titre_lecture": "Безопасност в парапланеризма: прочетете книгата онлайн",
+        "description_lecture": "Прочетете безплатно онлайн „Безопасност в парапланеризма“, книгата на Жюлиен Гарсия за нашите произшествия, техните цифри и вярванията на нашата общност.",
+        "locale": "bg_BG",
+        "gratuit": "Безплатна книга",
+        "accueil": "Начало",
+        "introuvable": "Тази страница не съществува.",
+        "image_alt": "Корица на книгата „Безопасност в парапланеризма“: парапланер над планините при здрач",
+        "presentation": "Тази книга не е наръчник по пилотиране. Тя е поглед към нашата общност и към начина, по който тя мисли за безопасността, написана от пилот, треньор и разследващ произшествия. Безплатна е – за четене онлайн или за изтегляне.",
+        "lire": "Четете онлайн",
+        "pdf": "Изтеглете PDF",
+        "epub": "Изтеглете EPUB",
+        "fichier": "Безопасност в парапланеризма - На наш собствен риск",
+        # Traduction faite avec l'aide de l'IA puis entièrement retravaillée par un pilote bulgare ; relecture bienvenue.
+        "traductions": "Този български превод е направен с помощта на изкуствен интелект и след това е изцяло преработен от Тихомир Иванов, пилот на парапланер. Възможно е все още да съдържа неточности. Забелязали сте грешка или искате да помогнете с редакцията? Пишете на Жюлиен: ",
+        "licence": 'Разпространява се под лиценз <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.bg">CC BY-NC-ND 4.0</a>: можете свободно да я споделяте, като посочвате автора, без търговска цел и без промени.',
+        "autres": "Тази книга е достъпна и на",
+        "navigation": "Езици",
+        "suggestion": "Тази книга е достъпна и на български.",
+        "suggestion_lien": "Прочетете я на български",
+        "traduction": "Превод: Тихомир Иванов",
     },
     "fa": {
         "nom": "فارسی",
@@ -420,7 +446,7 @@ def images_lecture(fichier, langue):
         prefixe = "images/" if langue == "fr" else "../images/"
         return f'src="{prefixe}{nom}.webp" width="{largeur}" height="{hauteur}" loading="lazy" decoding="async"'
 
-    texte, n = re.subn(r'src="\.\./images/((?:(?:fa|nl)/)?[a-z0-9-]+)\.png"', remplacer, texte)
+    texte, n = re.subn(r'src="\.\./images/((?:(?:fa|nl|bg)/)?[a-z0-9-]+)\.png"', remplacer, texte)
     with open(fichier, "w", encoding="utf-8") as f:
         f.write(texte)
     print(f"{fichier} : {n} image(s)", file=sys.stderr)
