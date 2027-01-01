@@ -79,7 +79,7 @@ PAGES = {
         "suggestion": "This book is also available in English.",
         "suggestion_lien": "Read it in English",
         # Ligne sous le nom de l'auteur sur la page d'accueil (traducteur ou relecteur crédité dans le colophon).
-        "traduction": "Translation: Joseph Ahearne, John Williams, Leo Goodwin, Scott Barrett and Judith Mole",
+        "traduction": "Translation: Joseph Ahearne, Judith Mole, Leo Goodwin, John Williams and Scott Barrett",
     },
     "de": {
         "nom": "Deutsch",
