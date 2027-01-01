@@ -200,8 +200,7 @@ PAGES = {
         "pdf": "Изтеглете PDF",
         "epub": "Изтеглете EPUB",
         "fichier": "Безопасност в парапланеризма - На наш собствен риск",
-        # Traduction faite avec l'aide de l'IA puis entièrement retravaillée par un pilote bulgare ; relecture bienvenue.
-        "traductions": "Този български превод е направен с помощта на изкуствен интелект и след това е изцяло преработен от Тихомир Иванов, пилот на парапланер. Възможно е все още да съдържа неточности. Забелязали сте грешка или искате да помогнете с редакцията? Пишете на Жюлиен: ",
+        "traductions": "",
         "licence": 'Разпространява се под лиценз <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.bg">CC BY-NC-ND 4.0</a>: можете свободно да я споделяте, като посочвате автора, без търговска цел и без промени.',
         "autres": "Тази книга е достъпна и на",
         "navigation": "Езици",

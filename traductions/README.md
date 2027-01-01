@@ -18,7 +18,7 @@ traductions/
   es/  (idem)
   it/  (idem)
   nl/  (idem, plus liminaire/avertissement.md)
-  bg/  (idem, plus liminaire/avertissement.md)
+  bg/  (idem)
   fa/  (idem, plus fonts/ et deux feuilles de style : voir « Le persan » plus bas)
 ```
 
@@ -47,7 +47,7 @@ La traduction néerlandaise est l’œuvre d’Egbert Heuvelman, pilote et membr
 
 ## Le bulgare
 
-La traduction bulgare est l’œuvre de Tihomir Ivanov, pilote bulgare, crédité dans `bg/liminaire/colophon.md` et sur la page d’accueil. Une première traduction a été faite depuis le français avec l’aide de l’IA par une autre pilote bulgare, puis Tihomir l’a entièrement retravaillée, en particulier les termes techniques : elle a donc un encadré (`bg/liminaire/avertissement.md`) et un message sur le site, qui le disent et invitent à aider. Le schéma de Reason a été traduit par le traducteur (`images/bg/`) ; le schéma de Wilde et l’infographie du voyage du héros restent ceux de l’original, dans `images/`.
+La traduction bulgare est l’œuvre de Tihomir Ivanov, pilote bulgare, crédité dans `bg/liminaire/colophon.md` et sur la page d’accueil. Comme pour l’anglais, l’italien et le persan, elle n’a ni encadré d’avertissement ni message sur le site. Le schéma de Reason a été traduit par le traducteur (`images/bg/`) ; le schéma de Wilde et l’infographie du voyage du héros restent ceux de l’original, dans `images/`.
 
 ## Le persan
 
