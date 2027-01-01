@@ -79,7 +79,7 @@ PAGES = {
         "suggestion": "This book is also available in English.",
         "suggestion_lien": "Read it in English",
         # Ligne sous le nom de l'auteur sur la page d'accueil (traducteur ou relecteur crédité dans le colophon).
-        "traduction": "Translation: Joseph Ahearne, Judith Mole, Leo Goodwin, John Williams and Scott Barrett",
+        "traduction": "Translation: Joseph Ahearne, Judith Mole, Leo Goodwin, John Williams and Scott Barrett, with thanks to Cross Country magazine (XCMag), which brought the team together.",
     },
     "de": {
         "nom": "Deutsch",
