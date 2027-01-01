@@ -72,12 +72,14 @@ PAGES = {
         "pdf": "Download the PDF",
         "epub": "Download the EPUB",
         "fichier": "Safety in Paragliding - At our own risk and peril",
-        "traductions": "This English version is, for now, a machine translation from French and may contain mistakes. A proper translation by pilots from the community is under way: if you prefer, you can wait for this better version. If you would like to help, contact Julien: ",
+        "traductions": "",
         "licence": 'Released under the <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en">CC BY-NC-ND 4.0</a> licence: you may share it freely with credit to the author, with no commercial use and no changes.',
         "autres": "This book is also available in",
         "navigation": "Languages",
         "suggestion": "This book is also available in English.",
         "suggestion_lien": "Read it in English",
+        # Ligne sous le nom de l'auteur sur la page d'accueil (traducteur ou relecteur crédité dans le colophon).
+        "traduction": "Translation: Joseph Ahearne, Judith Mole, Leo Goodwin, John Williams and Scott Barrett",
     },
     "de": {
         "nom": "Deutsch",

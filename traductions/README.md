@@ -37,6 +37,8 @@ Une traduction en cours se compile quand même : seuls les chapitres déjà pré
 
 ## L’italien
 
+La traduction anglaise est l’œuvre de pilotes bénévoles réunis avec l’aide du magazine *Cross Country* (XCMag) : Joseph Ahearne, Judith Mole, Leo Goodwin, John Williams et Scott Barrett, crédités dans `en/liminaire/colophon.md` et sur la page d’accueil. Comme pour l’italien et le persan, elle n’a ni encadré d’avertissement ni message sur le site.
+
 La traduction italienne est l’œuvre de Mario Josè Marescalchi, crédité dans `it/liminaire/colophon.md`. C’est une traduction humaine, complète (glossaire, remerciements et quatrième de couverture compris) : comme pour le persan, elle n’a ni encadré d’avertissement ni message sur le site. Les schémas restent ceux de l’original, dans `images/`.
 
 ## Le néerlandais
