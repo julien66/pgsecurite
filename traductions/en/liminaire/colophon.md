@@ -18,7 +18,7 @@ For convenience, this book most often refers to the pilot as “he”. It is non
 
 **Translation.** This English edition is translated from the French original, *Sécurité en parapente. À nos risques et périls ?*. It is published with the author’s consent. Figures from the French federation (FFVL) and other sources are given exactly as in the original.
 
-Translation: Joseph Ahearne, John Williams, Leo Goodwin, Scott Barrett, Judith Mole and Virpi Barrett
+Translation: Joseph Ahearne, John Williams, Leo Goodwin, Scott Barrett and Judith Mole
 
 Readers who spot an error or a clumsy turn of phrase are welcome to suggest a correction: <https://github.com/julien66/pgsecurite>
 
