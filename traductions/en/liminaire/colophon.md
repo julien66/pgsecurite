@@ -20,6 +20,8 @@ For convenience, this book most often refers to the pilot as “he”. It is non
 
 Translation: Joseph Ahearne, John Williams, Leo Goodwin, Scott Barrett and Judith Mole
 
+Many thanks to *Cross Country* magazine (XCMag), which helped bring this translation team together.
+
 Readers who spot an error or a clumsy turn of phrase are welcome to suggest a correction: <https://github.com/julien66/pgsecurite>
 
 Legal deposit: November 2026
