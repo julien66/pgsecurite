@@ -10,7 +10,7 @@
 <div style="border: 3px solid #b8860b; background: #fff8dc; color: #222; padding: 1em 1.2em; margin: 1em 0; font-size: 1.15em;">
 ```
 
-**This project is free of charge and openly licensed. This translation is the work of volunteer pilots: Joseph Ahearne, Judith Mole, Leo Goodwin, John Williams, Scott Barrett and Virpi Barrett. It may still contain inaccuracies or mistranslations.**
+**This project is free of charge and openly licensed. This translation is the work of volunteer pilots: Joseph Ahearne, John Williams, Leo Goodwin, Scott Barrett, Judith Mole and Virpi Barrett. It may still contain inaccuracies or mistranslations.**
 
 **Spotted an error or a clumsy turn of phrase, or want to help with the review? Contact Julien: <j.garcia@ffvl.fr>**
 
