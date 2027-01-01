@@ -122,7 +122,6 @@ The training pathway could therefore be reviewed according to the type of flying
 
 ### A charter rather than an obligation
 
-
 In free flight, neither the equipment list by type of flying nor the tailored training are meant to become obligations. The idea is not to constrain, but to write them into a federation charter. A charter is a collective agreement: that of members who share a vision of what the activity should be and of how to access it. Everyone remains free to ignore it, but its use provides the framework and the common sense of direction. The pilot who goes cross-country without a tracker or knowledge of the regulations commits no offence as long as they do not actually enter controlled airspace. They simply know that they are departing from what the community considers reasonable practice, and that if things went really badly wrong, it would then be harder for them to plead ignorance.
 
 Breaking the charter carries no penalty. Should we therefore believe it has no effect? That is not what I see in the field. Once safety practices are accepted, the community is on the contrary quite fierce in defending them itself. Post a nice video of yourself flying without a helmet on Instagram, and you will see! As a reminder, no regulation requires the independent pilot to wear a helmet. It is only required in schools, for tandem passengers, in competition, and where a prefectoral order requires it[^c-ffvl-casques]. And yet almost no one flies without one. Peer pressure does what regulation does not fully do.

@@ -9,7 +9,7 @@ In any case, without a target, a safety policy can neither succeed nor fail. A g
 
 ### First criterion: breaking the mechanical rise
 
-The first is almost arithmetical. More pilots means more accidents. If the risk stays the same for each pilot, the number of accidents and deaths simply follows the number of pilots.
+The first is almost arithmetic. More pilots means more accidents. If the risk stays the same for each pilot, the number of accidents and deaths simply follows the number of pilots.
 
 And that number is rising. The FFVL went from 34,387 memberships in 2023 to 37,680 in 2026, more than 4% a year over the last two years (see “The power of our beliefs”)[^c-obj-licences]. Since 2007, the federation has lost on average about 5 paraglider pilots per 10,000 memberships each year: 4.4 between 2007 and 2016, 5.9 between 2017 and 2021, 5.0 between 2022 and 2025[^c-obj-tendance]. At this rate, 37,680 memberships give about 19 deaths a year. With twice as many members, which our current growth makes conceivable in less than twenty years, it would be nearly 40. Without anyone having flown any worse.
 

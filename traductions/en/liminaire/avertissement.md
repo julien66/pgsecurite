@@ -1,4 +1,4 @@
-# Warning: machine translation {.unnumbered .unlisted}
+# About this translation {.unnumbered .unlisted}
 
 ```{=latex}
 \newsavebox{\avertissement}
@@ -10,9 +10,9 @@
 <div style="border: 3px solid #b8860b; background: #fff8dc; color: #222; padding: 1em 1.2em; margin: 1em 0; font-size: 1.15em;">
 ```
 
-**This project is free of charge and openly licensed. This translation was produced by artificial intelligence. On such a technical subject, it is likely to contain major inconsistencies or mistranslations.**
+**This project is free of charge and openly licensed. This translation is the work of volunteer pilots: Joseph Ahearne, John Williams, Leo Goodwin, Scott Barrett and Judith Mole, brought together with the help of *Cross Country* magazine (XCMag). It may still contain inaccuracies or mistranslations.**
 
-**If you can translate the French more accurately and you know the language of the free-flying community, your help is very welcome to offer a better version. Contact Julien: <j.garcia@ffvl.fr>**
+**Spotted an error or a clumsy turn of phrase, or want to help with the review? Contact Julien: <j.garcia@ffvl.fr>**
 
 ```{=html}
 </div>
