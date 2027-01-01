@@ -1,6 +1,6 @@
 # Traductions
 
-Le livre est traduit en anglais (`en/`), en allemand (`de/`), en espagnol (`es/`), en italien (`it/`), en néerlandais (`nl/`) et en persan (`fa/`). Le français, à la racine du dépôt, reste la version de référence : une traduction suit toujours le texte français, jamais l'inverse.
+Le livre est traduit en anglais (`en/`), en allemand (`de/`), en espagnol (`es/`), en italien (`it/`), en néerlandais (`nl/`), en bulgare (`bg/`) et en persan (`fa/`). Le français, à la racine du dépôt, reste la version de référence : une traduction suit toujours le texte français, jamais l'inverse.
 
 ## Organisation
 
@@ -18,6 +18,7 @@ traductions/
   es/  (idem)
   it/  (idem)
   nl/  (idem, plus liminaire/avertissement.md)
+  bg/  (idem, plus liminaire/avertissement.md)
   fa/  (idem, plus fonts/ et deux feuilles de style : voir « Le persan » plus bas)
 ```
 
@@ -41,6 +42,10 @@ La traduction italienne est l’œuvre de Mario Josè Marescalchi, crédité dan
 ## Le néerlandais
 
 La traduction néerlandaise est l’œuvre d’Egbert Heuvelman, pilote et membre de la commission de sécurité de la KNVvL (fédération néerlandaise), crédité dans `nl/liminaire/colophon.md` et sur la page d’accueil. Elle a été faite directement depuis le français avec l’aide de l’IA, et elle est en cours de relecture par des pilotes néerlandophones : elle a donc un encadré (`nl/liminaire/avertissement.md`) et un message sur le site, qui le disent et invitent à aider. Les trois schémas ont été traduits par Egbert (`images/nl/`), y compris l’infographie du voyage du héros, avec l’accord de Florent Salem.
+
+## Le bulgare
+
+La traduction bulgare est l’œuvre de Tihomir Ivanov, pilote bulgare, crédité dans `bg/liminaire/colophon.md` et sur la page d’accueil. Une première traduction a été faite depuis le français avec l’aide de l’IA par une autre pilote bulgare, puis Tihomir l’a entièrement retravaillée, en particulier les termes techniques : elle a donc un encadré (`bg/liminaire/avertissement.md`) et un message sur le site, qui le disent et invitent à aider. Le schéma de Reason a été traduit par le traducteur (`images/bg/`) ; le schéma de Wilde et l’infographie du voyage du héros restent ceux de l’original, dans `images/`.
 
 ## Le persan
 
